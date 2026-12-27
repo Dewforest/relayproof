@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RelayProof · Release decisions</title>
+  <meta name="description" content="A replayable release desk. Follow an actual CSV regression from a support report to a staging decision. A local Meko and PostgreSQL experiment.">
+  <link rel="stylesheet" href="site/app.css">
+  <link rel="icon" href="site/relay.svg">
+  <script defer src="evidence/trace.js"></script>
+  <script defer src="evidence/scores.js"></script>
+  <script defer src="site/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="logo" href="#Atlas-107"><img src="site/relay.svg" alt="" width="30" height="30">RelayProof</a>
+      <nav aria-label="Experiment">
+        <a href="#Atlas-107" id="desk">Decisions</a>
+        <a href="#audit" id="audit">Audit report</a>
+        <a href="#recovery" id="recovery">Recovery</a>
+      </nav>
+      <div class="capture"><span class="disc"></span> Recorded run <span class="muted">/ Meko local</span></div>
+    </div>
+  </header>
+  <main id="app" class="wrap"><noscript>Enable JavaScript or open the <a href="evidence/audit.md">audit report</a>.</noscript></main>
+  <footer class="wrap"><span>Controlled CSV scenarios · Real local executions · No deployment</span>
+    <a href="evidence/audit.md" download>Download audit ↓</a></footer>
+  <dialog id="detail" aria-label="Evidence inspector">
+    <form method="dialog"><button aria-label="Close evidence inspector" class="outline">Close ×</button></form>
+    <div id="inspector"></div>
+  </dialog>
+</body>
+</html>

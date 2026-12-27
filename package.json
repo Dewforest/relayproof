@@ -1,0 +1,7 @@
+{
+  "name": "relayproof",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": { "@electric-sql/pglite": "0.6.4" }
+}
