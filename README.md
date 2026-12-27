@@ -2,11 +2,11 @@
 
 **A green test missed a broken import. The previous shift left a 12-byte test that caught it.**
 
-[Open the recorded release desk](index.html) · [Watch the two-minute demo](RelayProof.mp4) · [Read the jury deck](RelayProof.pdf) · [Read the audit](evidence/audit.md) · [Inspect the trace data](evidence/trace.js)
+[Open the recorded release desk](https://dewforest.github.io/relayproof/) · [Watch the two-minute demo](https://dewforest.github.io/relayproof/RelayProof.mp4) · [Read the jury deck](https://dewforest.github.io/relayproof/RelayProof.pdf) · [Read the audit](evidence/audit.md) · [Inspect the trace data](evidence/trace.js)
 
 Atlas-107 can import an ordinary row. Give it the single name `"Lake, Mia"` and it creates two columns. A support agent saved this failing input in Meko. QA retrieved it after a restart and tested a new build. The release agent put Atlas-107 on hold. Atlas-108 preserved the same name and entered the local staging queue.
 
-[![Atlas-107 passed the smoke test and failed the customer replay.](evidence/decision.png)](index.html#Atlas-107)
+[![Atlas-107 passed the smoke test and failed the customer replay.](evidence/decision.png)](https://dewforest.github.io/relayproof/#Atlas-107)
 
 ## Explain one decision
 
